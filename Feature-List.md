@@ -1,5 +1,3 @@
-# Feature List
-
 Slack-clone, a Slack clone, is a messaging app and communication platform for business and teams.
 
 ### 1. Hosting on Render
