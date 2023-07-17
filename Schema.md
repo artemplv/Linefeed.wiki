@@ -42,6 +42,7 @@
 
 * index on ```author_id ```
 * index on ```workspace_id ```
+* index on ```parent_message_id ```
 
 ## ```channels```
 
