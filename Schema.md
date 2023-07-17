@@ -41,3 +41,31 @@
 
 * index on ```author_id ```
 * index on ```workspace_id ```
+
+## ```channels```
+
+| column name        | data type | details                        |
+|--------------------|-----------|--------------------------------|
+| ```id```           | bigint    | not null, primary key          |
+| ```name```         | string    | not null                       |
+| ```description```  | text      |                                |
+| ```owner_id```     | bigint    | not null, indexed, foreign_key |
+| ```workspace_id``` | bigint    | not null, indexed, foreign_key |
+| ```created_at```   | datetime  | not null                       |
+| ```updated_at```   | datetime  | not null                       |
+
+* index on ```owner_id ```
+* index on ```workspace_id ```
+
+## ```chats```
+
+| column name        | data type | details                        |
+|--------------------|-----------|--------------------------------|
+| ```id```           | bigint    | not null, primary key          |
+| ```owner_id```     | bigint    | not null, indexed, foreign_key |
+| ```workspace_id``` | bigint    | not null, indexed, foreign_key |
+| ```created_at```   | datetime  | not null                       |
+| ```updated_at```   | datetime  | not null                       |
+
+* index on ```owner_id ```
+* index on ```workspace_id ```
