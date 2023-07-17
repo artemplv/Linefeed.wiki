@@ -27,3 +27,17 @@
 | ```updated_at``` | datetime  | not null                       |
 
 * index on ```owner_id```
+
+## ```messages```
+
+| column name        | data type | details                        |
+|--------------------|-----------|--------------------------------|
+| ```id```           | bigint    | not null, primary key          |
+| ```body```         | text      | not null                       |
+| ```author_id```    | bigint    | not null, indexed, foreign_key |
+| ```workspace_id``` | bigint    | not null, indexed, foreign_key |
+| ```created_at```   | datetime  | not null                       |
+| ```updated_at```   | datetime  | not null                       |
+
+* index on ```author_id ```
+* index on ```workspace_id ```
