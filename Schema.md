@@ -34,6 +34,7 @@
 |--------------------|-----------|--------------------------------|
 | ```id```           | bigint    | not null, primary key          |
 | ```body```         | text      | not null                       |
+| ```parent_message_id```        | bigint      | indexed, foreign_key |
 | ```author_id```    | bigint    | not null, indexed, foreign_key |
 | ```workspace_id``` | bigint    | not null, indexed, foreign_key |
 | ```created_at```   | datetime  | not null                       |
