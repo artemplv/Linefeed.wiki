@@ -1,6 +1,6 @@
 Slack-clone, a Slack clone, is a messaging app and communication platform for business and teams.
 
-### 1. Hosting on Render (07/28/2023)
+### 1. Hosting on Render (07/24/2023)
 ### 2. User Authentication (07/21, 2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
